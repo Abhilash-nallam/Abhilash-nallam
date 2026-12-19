@@ -98,6 +98,8 @@ The public repository currently has no project details beyond its title in the R
   />
 </p>
 
+**Last 12 months:** 695 contributions across 61 active days · 2-day current streak · longest streak of 5 days · 21 public repositories.
+
 <p align="center">
   <img
     src="assets/language-distribution.svg"
@@ -105,6 +107,8 @@ The public repository currently has no project details beyond its title in the R
     alt="Top languages across public repositories by source bytes: TypeScript 61.8%, Dart 9.3%, Python 6.7%, JavaScript 6.1%, HTML 5.6%, and PHP 4.3%."
   />
 </p>
+
+**Top languages by repository source bytes:** TypeScript 61.8% · Dart 9.3% · Python 6.7% · JavaScript 6.1% · HTML 5.6% · PHP 4.3%.
 
 <p align="center"><sub>Activity and language visuals use public GitHub data captured on December 19, 2026; they are snapshots, not live counters.</sub></p>
 
