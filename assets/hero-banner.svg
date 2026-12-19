@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">ABHILASH — Engineering Ideas Into Reality</title>
+  <desc id="description">An animated midnight-blue aurora with luminous orbital rings, drifting particles, and the tagline Think Beyond Code. Build Beyond Limits.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050817"/>
+      <stop offset=".52" stop-color="#09112a"/>
+      <stop offset="1" stop-color="#100a25"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2=".2" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#3778ff" stop-opacity="0"/>
+      <stop offset=".32" stop-color="#24d9ff" stop-opacity=".72"/>
+      <stop offset=".68" stop-color="#7863ff" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#b253ff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-.12 0;.12 0;-.12 0" dur="14s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="type-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f6fbff"/>
+      <stop offset=".48" stop-color="#d8f7ff"/>
+      <stop offset=".76" stop-color="#9dbeff"/>
+      <stop offset="1" stop-color="#e7d8ff"/>
+      <animate attributeName="x1" values="0;-.35;0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="vignette">
+      <stop offset=".34" stop-color="#030612" stop-opacity="0"/>
+      <stop offset="1" stop-color="#030612" stop-opacity=".72"/>
+    </radialGradient>
+    <filter id="soft-glow" x="-60%" y="-100%" width="220%" height="300%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="text-glow" x="-30%" y="-80%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="particle-glow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#background)"/>
+  <path d="M-80 250 C125 105 250 340 460 190 S810 80 1010 205 S1200 285 1290 130" fill="none" stroke="url(#aurora)" stroke-width="92" opacity=".34" filter="url(#soft-glow)">
+    <animate attributeName="d" dur="18s" repeatCount="indefinite" values="M-80 250 C125 105 250 340 460 190 S810 80 1010 205 S1200 285 1290 130;M-80 170 C125 315 250 85 460 230 S810 310 1010 150 S1200 120 1290 240;M-80 250 C125 105 250 340 460 190 S810 80 1010 205 S1200 285 1290 130"/>
+  </path>
+  <path d="M-60 292 C130 195 280 325 465 245 S790 125 965 205 S1160 280 1270 190" fill="none" stroke="url(#aurora)" stroke-width="34" opacity=".58">
+    <animate attributeName="d" dur="22s" repeatCount="indefinite" values="M-60 292 C130 195 280 325 465 245 S790 125 965 205 S1160 280 1270 190;M-60 230 C130 130 280 295 465 175 S790 200 965 255 S1160 150 1270 250;M-60 292 C130 195 280 325 465 245 S790 125 965 205 S1160 280 1270 190"/>
+  </path>
+  <path d="M40 305 C260 225 348 305 520 230 S845 168 1040 238" fill="none" stroke="#42dcff" stroke-width="1.5" opacity=".65" stroke-dasharray="3 15">
+    <animate attributeName="stroke-dashoffset" values="0;-180" dur="10s" repeatCount="indefinite"/>
+  </path>
+
+  <g fill="none" stroke-linecap="round">
+    <ellipse cx="600" cy="170" rx="310" ry="104" stroke="#56cfff" stroke-opacity=".2" stroke-width="1">
+      <animateTransform attributeName="transform" type="rotate" values="0 600 170;360 600 170" dur="42s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="600" cy="170" rx="258" ry="128" stroke="#aa8bff" stroke-opacity=".27" stroke-width="1.2" stroke-dasharray="210 820">
+      <animateTransform attributeName="transform" type="rotate" values="360 600 170;0 600 170" dur="32s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="600" cy="170" rx="352" ry="76" stroke="#42caff" stroke-opacity=".18" stroke-width="1" stroke-dasharray="150 760">
+      <animateTransform attributeName="transform" type="rotate" values="-12 600 170;348 600 170" dur="54s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+
+  <g fill="#b9f4ff" filter="url(#particle-glow)">
+    <circle cx="190" cy="105" r="1.7"><animate attributeName="cy" values="105;92;105" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;1;.25" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="315" cy="270" r="1.3"><animate attributeName="cy" values="270;256;270" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;.9;.2" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="438" cy="82" r="1.5"><animate attributeName="cy" values="82;96;82" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;.85;.2" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="761" cy="73" r="1.8"><animate attributeName="cy" values="73;58;73" dur="5.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;1;.25" dur="5.5s" repeatCount="indefinite"/></circle>
+    <circle cx="894" cy="282" r="1.4"><animate attributeName="cy" values="282;267;282" dur="6.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;.9;.2" dur="6.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1030" cy="112" r="1.5"><animate attributeName="cy" values="112;125;112" dur="5.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;.95;.2" dur="5.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1080" cy="210" r="1.2"><animate attributeName="cy" values="210;197;210" dur="7.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;.8;.2" dur="7.2s" repeatCount="indefinite"/></circle>
+    <circle cx="120" cy="225" r="1.2"><animate attributeName="cy" values="225;238;225" dur="6.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;.8;.2" dur="6.2s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <rect width="1200" height="360" fill="url(#vignette)"/>
+  <g text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif">
+    <text x="600" y="158" fill="#70dfff" opacity=".68" font-size="54" font-weight="700" letter-spacing="13" filter="url(#text-glow)">ABHILASH</text>
+    <text x="600" y="158" fill="url(#type-light)" font-size="54" font-weight="700" letter-spacing="13">ABHILASH</text>
+    <text x="600" y="198" fill="#dbeaff" font-size="12" font-weight="500" letter-spacing="5">ENGINEERING IDEAS INTO REALITY</text>
+    <path d="M510 220 H690" stroke="#6ddfff" stroke-opacity=".55" stroke-width="1">
+      <animate attributeName="stroke-opacity" values=".25;.8;.25" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <text x="600" y="250" fill="#9baacb" font-size="10" font-weight="400" letter-spacing="3.2">THINK BEYOND CODE. BUILD BEYOND LIMITS.</text>
+  </g>
+</svg>
