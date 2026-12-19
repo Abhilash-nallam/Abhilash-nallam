@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190" role="img" aria-labelledby="title description">
+  <title id="title">DigiSeva Center</title>
+  <desc id="description">A government-services website for document-service booking and application workflows.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091b22"/><stop offset="1" stop-color="#12323a"/></linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5ce4c5"/><stop offset="1" stop-color="#82d8ff"/></linearGradient>
+  </defs>
+  <rect width="800" height="190" rx="20" fill="url(#bg)"/>
+  <circle cx="685" cy="95" r="100" fill="#318876" opacity=".19"/>
+  <path d="m638 74 48-27 48 27v7h-96z" fill="#1c5551" stroke="url(#mint)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M646 86h80v4h-80zm6 9h8v34h-8zm19 0h8v34h-8zm19 0h8v34h-8zm19 0h8v34h-8zm-65 38h84v7h-84z" fill="#57cdb3"/>
+  <path d="M637 146h99" stroke="#81e4d1" stroke-width="2" stroke-linecap="round"/>
+  <text x="42" y="48" fill="#6ee4ca" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">PUBLIC SERVICE, MADE DIGITAL</text>
+  <text x="42" y="104" fill="#f1fbf8" font-family="Arial,sans-serif" font-size="38" font-weight="700">DigiSeva Center</text>
+  <text x="44" y="137" fill="#a7c7c4" font-family="Arial,sans-serif" font-size="16">Online document-service booking and applications.</text>
+  <path d="M42 158h208" stroke="url(#mint)" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190" role="img" aria-labelledby="title description">
+  <title id="title">BitsResources</title>
+  <desc id="description">A visual marker for a repository whose project details are not documented.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#1b2639"/></linearGradient>
+    <linearGradient id="stack" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#60d9e8"/><stop offset="1" stop-color="#8c9dff"/></linearGradient>
+  </defs>
+  <rect width="800" height="190" rx="20" fill="url(#bg)"/>
+  <circle cx="686" cy="95" r="98" fill="#35698b" opacity=".2"/>
+  <path d="m685 47 45 24-45 24-45-24zm-45 39 45 24 45-24m-90 39 45 24 45-24" fill="none" stroke="url(#stack)" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M640 86v39m90-39v39m-90 0v13m90-13v13" stroke="#6bd7e8" stroke-width="2"/>
+  <text x="42" y="48" fill="#73dbe8" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">REPOSITORY SPOTLIGHT</text>
+  <text x="42" y="104" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="38" font-weight="700">BitsResources</text>
+  <text x="44" y="137" fill="#aebed0" font-family="Arial,sans-serif" font-size="16">Project overview not yet documented.</text>
+  <path d="M42 158h204" stroke="url(#stack)" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190" role="img" aria-labelledby="title description">
+  <title id="title">Infinite Music</title>
+  <desc id="description">An offline-first Flutter music app with a local catalog and synchronization.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10162a"/><stop offset="1" stop-color="#22203e"/></linearGradient>
+    <linearGradient id="sound" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#50dfff"/><stop offset=".55" stop-color="#7b91ff"/><stop offset="1" stop-color="#c17aff"/></linearGradient>
+  </defs>
+  <rect width="800" height="190" rx="20" fill="url(#bg)"/>
+  <circle cx="688" cy="95" r="98" fill="#5a4a9b" opacity=".22"/>
+  <g fill="url(#sound)">
+    <rect x="635" y="82" width="8" height="27" rx="4"/><rect x="650" y="64" width="8" height="62" rx="4"/>
+    <rect x="665" y="49" width="8" height="91" rx="4"/><rect x="680" y="73" width="8" height="44" rx="4"/>
+    <rect x="695" y="57" width="8" height="76" rx="4"/><rect x="710" y="42" width="8" height="106" rx="4"/>
+    <rect x="725" y="69" width="8" height="52" rx="4"/>
+  </g>
+  <path d="M620 154h128" stroke="#8c7fe7" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  <text x="42" y="48" fill="#8bdcff" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">MUSIC, EVEN OFFLINE</text>
+  <text x="42" y="104" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="39" font-weight="700">Infinite Music</text>
+  <text x="44" y="137" fill="#afb9d5" font-family="Arial,sans-serif" font-size="16">A local catalog with sync, search and library.</text>
+  <path d="M42 158h208" stroke="url(#sound)" stroke-width="3" stroke-linecap="round"/>
+</svg>

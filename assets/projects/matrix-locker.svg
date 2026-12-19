@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190" role="img" aria-labelledby="title description">
+  <title id="title">Matrix Locker</title>
+  <desc id="description">A local-first vault scaffold with encrypted storage and a biometric unlock path.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111525"/><stop offset="1" stop-color="#20233c"/></linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d7cff"/><stop offset="1" stop-color="#52caff"/></linearGradient>
+  </defs>
+  <rect width="800" height="190" rx="20" fill="url(#bg)"/>
+  <circle cx="689" cy="95" r="97" fill="#7658ba" opacity=".2"/>
+  <rect x="648" y="82" width="82" height="63" rx="13" fill="#171d32" stroke="url(#purple)" stroke-width="3"/>
+  <path d="M663 83V67a26 26 0 0 1 52 0v16" fill="none" stroke="#b19dff" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="689" cy="108" r="6" fill="#71d5ff"/>
+  <path d="M689 114v13" stroke="#71d5ff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M626 48h14m-7-7v14m110 77h14m-7-7v14" stroke="#a88fff" stroke-width="2" opacity=".8"/>
+  <text x="42" y="48" fill="#b39bff" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">PRIVATE BY DESIGN</text>
+  <text x="42" y="104" fill="#f5f3ff" font-family="Arial,sans-serif" font-size="40" font-weight="700">Matrix Locker</text>
+  <text x="44" y="137" fill="#b2b2cf" font-family="Arial,sans-serif" font-size="16">A local-first vault scaffold for Flutter.</text>
+  <path d="M42 158h196" stroke="url(#purple)" stroke-width="3" stroke-linecap="round"/>
+</svg>

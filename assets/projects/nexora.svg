@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190" role="img" aria-labelledby="title description">
+  <title id="title">NEXORA</title>
+  <desc id="description">A secure, local-first authenticator and two-factor authentication project.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081725"/><stop offset="1" stop-color="#14213c"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#42d9ff"/><stop offset="1" stop-color="#7487ff"/></linearGradient>
+  </defs>
+  <rect width="800" height="190" rx="20" fill="url(#bg)"/>
+  <circle cx="690" cy="92" r="96" fill="#233e76" opacity=".28"/>
+  <circle cx="690" cy="92" r="58" fill="none" stroke="url(#line)" stroke-width="2" opacity=".65"/>
+  <circle cx="690" cy="92" r="40" fill="#101c31" stroke="#4abde8" stroke-width="2"/>
+  <path d="M675 88v-8a15 15 0 0 1 30 0v8m-34 0h38v27h-38z" fill="none" stroke="#8ceaff" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="690" cy="100" r="3" fill="#8ceaff"/>
+  <path d="M690 103v6" stroke="#8ceaff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="610" cy="36" r="4" fill="#4ddcff"/><circle cx="758" cy="59" r="3" fill="#8b9cff"/><circle cx="745" cy="145" r="4" fill="#b19aff"/>
+  <text x="42" y="48" fill="#70dfff" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">LOCAL-FIRST AUTHENTICATOR</text>
+  <text x="42" y="104" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="42" font-weight="700">NEXORA</text>
+  <text x="44" y="137" fill="#a8b8d5" font-family="Arial,sans-serif" font-size="16">Two-factor authentication, built with care.</text>
+  <path d="M42 158h176" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+</svg>
